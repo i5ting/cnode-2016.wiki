@@ -20,11 +20,15 @@ Welcome to the cnode-2016 wiki!
 
 # 文档汇总
 
+- [让我们谈谈「生产环境中的 Node.js」- Node 地下铁第 1 次线下沙龙总结](https://cnodejs.org/topic/5694c72cc2289f51658f096b)
 
 # 精华汇总
 
 ## nodejs 科普
 
+- [Koa中间件功能源码阅读](https://cnodejs.org/topic/56a33e24cf60b1b94bab33f8)
+- [从os.cpus()来分析nodejs源码结构](https://cnodejs.org/topic/569dc6e8e6816bdc6dab52fb)
+- [ 理解 Promise 的工作原理](https://cnodejs.org/topic/569c8226adf526da2aeb23fd)
 
 ## 架构
  
@@ -33,6 +37,8 @@ Welcome to the cnode-2016 wiki!
 ## 翻译
 
 - [Express 开发与部署最佳实践](https://cnodejs.org/topic/56a3c8f47ec020ed4b96b2cd)
+- [每天一条JS小知识(jstips中文翻译)](https://cnodejs.org/topic/56a050ac8392272262331d62)
+- [Lodash4正式版发布了！以及提前翻译的中文文档](https://cnodejs.org/topic/5695bbb7c2289f51658f0996)
 
 ## Feature
 
@@ -45,3 +51,7 @@ Welcome to the cnode-2016 wiki!
 - [Commit message 和 Change log 编写指南](https://cnodejs.org/topic/56a1b9d68392272262331dbd)
 
 # 社区项目
+
+## 客户端
+
+- [CNode.js Swift for iOS 发布](https://cnodejs.org/topic/5698c285e5c79df62a37a13b)
