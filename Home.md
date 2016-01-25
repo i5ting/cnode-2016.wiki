@@ -41,5 +41,7 @@ Welcome to the cnode-2016 wiki!
 
 ## 其他
 
+- [handlebars玩家指南](https://cnodejs.org/topic/56a2e8b1cd415452622eed2d)
 - [Commit message 和 Change log 编写指南](https://cnodejs.org/topic/56a1b9d68392272262331dbd)
+
 # 社区项目
