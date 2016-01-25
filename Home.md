@@ -12,7 +12,9 @@ Welcome to the cnode-2016 wiki!
  
 # Node Party国内线下聚会
 
-## 2015年5月
+## 2016年1月
+
+- [bj 1月23日 NodeParty@世贸天阶，报名已截止！](https://cnodejs.org/topic/569dd496c6f738f86d38363c)
 
 
 
