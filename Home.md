@@ -36,6 +36,7 @@ Welcome to the cnode-2016 wiki!
 
 ## Feature
 
+- [ES6 高阶箭头函数](https://cnodejs.org/topic/56a1d827cd415452622eed07)
 - [在Web应用中使用装饰器（Decorator）初体验](https://cnodejs.org/topic/56a46ec8073124894b190aa4)
 
 ## 其他
