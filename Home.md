@@ -34,6 +34,9 @@ Welcome to the cnode-2016 wiki!
 
 - [Express 开发与部署最佳实践](https://cnodejs.org/topic/56a3c8f47ec020ed4b96b2cd)
 
+## Feature
+
+- [在Web应用中使用装饰器（Decorator）初体验](https://cnodejs.org/topic/56a46ec8073124894b190aa4)
 ## 其他
 
 # 社区项目
