@@ -37,6 +37,8 @@ Welcome to the cnode-2016 wiki!
 ## Feature
 
 - [在Web应用中使用装饰器（Decorator）初体验](https://cnodejs.org/topic/56a46ec8073124894b190aa4)
+
 ## 其他
 
+- [Commit message 和 Change log 编写指南](https://cnodejs.org/topic/56a1b9d68392272262331dbd)
 # 社区项目
